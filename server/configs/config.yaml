@@ -1,0 +1,8 @@
+train_dir: data/raw/train
+val_dir: data/raw/val
+test_dir: data/raw/test
+img_size: 160
+batch_size: 32
+epochs: 5
+model_name: MobileNetV2
+model_path: artifacts/model.keras

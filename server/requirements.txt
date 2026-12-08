@@ -1,0 +1,22 @@
+# Core
+tensorflow>=2.15
+keras>=2.15
+numpy
+pandas
+seaborn
+scikit-learn
+matplotlib
+opencv-python
+Pillow
+albumentations
+pyyaml
+tensorboard
+
+# App
+streamlit
+
+# Dev
+black
+isort
+flake8
+pytest
